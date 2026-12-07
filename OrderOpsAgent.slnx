@@ -1,2 +1,3 @@
 <Solution>
+  <Project Path="OrderOps.Agent/OrderOps.Agent.csproj" />
 </Solution>
